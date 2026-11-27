@@ -5,7 +5,7 @@ permalink: /precio-luz/
 
 # Política de privacidad de Precio de la luz
 
-**Última actualización:** 26 de noviembre de 2026
+**Última actualización:** 27 de noviembre de 2026
 
 Precio de la luz es una aplicación que muestra el precio de la luz de la
 tarifa regulada (PVPC) por horas y, si lo activas, avisa de la hora más
@@ -70,4 +70,4 @@ Si esta política cambia, se actualizará la fecha de arriba.
 
 ## Contacto
 
-Para cualquier consulta sobre privacidad: sorgintxikia13@gmail.com
+Para cualquier consulta sobre privacidad: meloniusdeveloper@gmail.com

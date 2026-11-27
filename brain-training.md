@@ -5,7 +5,7 @@ permalink: /brain-training/
 
 # Política de privacidad de Brain Training
 
-**Última actualización:** 20 de noviembre de 2026
+**Última actualización:** 27 de noviembre de 2026
 
 Brain Training es una aplicación de entrenamiento cerebral que funciona sin
 conexión y sin cuentas de usuario. Esta política explica qué datos maneja.
@@ -64,4 +64,4 @@ Si esta política cambia, se actualizará la fecha de arriba.
 
 ## Contacto
 
-Para cualquier consulta sobre privacidad: sorgintxikia13@gmail.com
+Para cualquier consulta sobre privacidad: meloniusdeveloper@gmail.com
