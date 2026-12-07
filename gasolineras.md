@@ -5,7 +5,7 @@ permalink: /gasolineras/
 
 # Política de privacidad de Gasolineras
 
-**Última actualización:** 27 de noviembre de 2026
+**Última actualización:** 7 de diciembre de 2026
 
 Gasolineras es una aplicación que muestra los precios de los carburantes de
 las gasolineras de la zona que elijas y cuál es la más barata para cada
@@ -16,7 +16,7 @@ explica qué datos maneja.
 
 Para mostrar los precios, la app consulta mediante HTTPS el servicio público
 de precios de carburantes del Ministerio para la Transición Ecológica y el
-Reto Demográfico (`sedeaplicaciones.minetur.gob.es`). En cada consulta solo
+Reto Demográfico (`energia.serviciosmin.gob.es`). En cada consulta solo
 se pide:
 
 - La lista de gasolineras de la provincia o del municipio que has elegido en
